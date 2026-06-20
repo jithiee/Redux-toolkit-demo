@@ -1,0 +1,13 @@
+.main{
+    display: flex;
+    background-color: brown;
+    color: white;
+    justify-content: center;
+}
+ul{
+    display: flex   ;
+    gap: 30px;
+    color:white;
+    list-style: none;
+     
+}
